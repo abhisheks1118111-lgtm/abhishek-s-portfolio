@@ -23,7 +23,7 @@ export const PROFILE = {
   department: 'Electrical & Electronics Engineering',
   academicYear: '3rd Year',
   location: 'Kerala, India',
-  email: 'abhisheks1118111@gmail.com',
+  email: 'abhishek.s1118111@gmail.com',
   github: 'https://github.com/abhisheks1118111-lgtm',
   linkedin: 'https://www.linkedin.com/in/-abhishek-s-/',
   resumePath: '/Abhishek_S_Resume.pdf',

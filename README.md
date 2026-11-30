@@ -82,7 +82,7 @@ All portfolio data lives in `src/data/`. Edit the TypeScript files directly:
 
 | Channel | Link |
 |---|---|
-| Email | abhisheks1118111@gmail.com |
+| Email | abhishek.s1118111@gmail.com |
 | GitHub | [abhisheks1118111-lgtm](https://github.com/abhisheks1118111-lgtm) |
 | LinkedIn | [-abhishek-s-](https://www.linkedin.com/in/-abhishek-s-/) |
 
