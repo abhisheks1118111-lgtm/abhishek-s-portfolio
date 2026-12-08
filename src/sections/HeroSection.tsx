@@ -2,6 +2,7 @@ import { ArrowRight, Download, Mail, Award } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { PROFILE } from '../data/profile';
 import { HeroBlueprintGraphic } from '../components/HeroBlueprintGraphic';
+import MicroSlats from '../components/MicroSlats';
 
 export function HeroSection() {
   const scrollTo = (id: string) => {
@@ -14,10 +15,40 @@ export function HeroSection() {
       id="home"
       className="relative overflow-hidden blueprint-grid-dark text-white border-b border-[#174A86]/60"
     >
-      {/* Subtle Architectural Accent Line */}
-      <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#E8B64C]/40 to-transparent" />
+      {/* Interactive WebGL2 MicroSlats Field Background (Home Section Only) */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 z-0 pointer-events-none opacity-75"
+      >
+        <MicroSlats
+          preset="swell"
+          color="#1E5EA8"
+          glintColor="#E8B64C"
+          backgroundColor="transparent"
+          slatWidth={8}
+          slatHeight={20}
+          gap={4}
+          roundness={0.4}
+          speed={0.5}
+          glint={0.75}
+          contrast={1.25}
+          fog={0.55}
+          interactive
+          cursorStrength={1}
+          cursorSize={44}
+          swirl={0.35}
+          trail={1.4}
+          lean={0.25}
+          intro
+        />
+        {/* Gentle readability scrim preserving high text contrast */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#061A37]/65 via-[#061A37]/30 to-[#061A37]/20" />
+      </div>
 
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+      {/* Subtle Architectural Accent Line */}
+      <div className="relative z-10 inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#E8B64C]/40 to-transparent" />
+
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
           {/* Left Column: Identity, Headline, Leadership Highlights, CTAs */}
           <div className="lg:col-span-7 space-y-6">
